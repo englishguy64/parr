@@ -378,3 +378,7 @@
 .home .quote.welcome p { font-size: 1.05rem; line-height: 1.7; margin: 0 0 16px; color: #1f2937; }
 .home .quote.welcome p:last-child { margin-bottom: 0; }
 .home .quote.welcome { max-width: 820px; padding: 24px; }
+
+/* Home page: the heading sits on its own line above the icons */
+.title-row:has(.home-heading) { flex-wrap: wrap; row-gap: 12px; }
+.title-row .home-heading { flex: 0 0 100%; margin-left: 0; }
