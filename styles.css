@@ -379,10 +379,14 @@
 .home .quote.welcome p:last-child { margin-bottom: 0; }
 .home .quote.welcome { max-width: 820px; padding: 24px; }
 
-/* Home page, mobile only: the heading sits on its own line above the icons so it does not wrap */
+/* Pages with a home icon after the heading: icons on the right, same as the home page */
+.title-row .home-heading + .home-link { margin-left: auto; }
+.title-row .home-link + .page-link { margin-left: 14px; }
+
+/* All pages, mobile only: the heading sits on its own line above the icons so it does not wrap */
 @media (max-width: 600px) {
     .title-row.home-row { flex-wrap: wrap; row-gap: 12px; }
     .title-row .home-heading { flex: 0 0 100%; margin-left: 0; }
-    .title-row .home-heading + .page-link { margin-left: 0; }
+    .title-row .home-heading + .page-link, .title-row .home-heading + .home-link { margin-left: 0; }
     .title-row.home-row .li-link { margin-left: 14px; }
 }
