@@ -1,0 +1,22 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# manim render scratch (keep only the final videos in media/videos/*/480p15/*.mp4)
+manim/media/images/
+manim/media/texts/
+manim/media/videos/**/partial_movie_files/
+
+# Visual Studio / .NET build artifacts
+.vs/
+bin/
+obj/
+
+# Passkey demo SQLite database (contains user and public key data)
+passkeys.db
+passkeys.db-shm
+passkeys.db-wal
+
+# Certificates and secrets (the BankID root CA .pem files in certs/ are public and are kept)
+*.p12
+*.pfx
