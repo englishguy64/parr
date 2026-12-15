@@ -6,7 +6,7 @@ A static web site of short, illustrated "receipes" (technical how-tos) that act 
 
 Receipes are grouped into tabs:
 
-- **API Management** - Azure APIM policies, subscriptions, managed identities, and authorising Angular SPAs and Claude.
+- **API Management** - Azure APIM policies, subscriptions, managed identities, and authorising Claude.
 - **Foundry** - Microsoft Foundry agents and toolboxes.
 - **Other** - MCP connectors and passkey sign-in with ASP.NET Core.
 
