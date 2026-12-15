@@ -4,11 +4,11 @@ A static web site of short, illustrated "receipes" (technical how-tos) that act 
 
 ## Topics
 
-Receipes are grouped into tabs:
+Receipes are grouped into:
 
-- **API Management** - Azure APIM policies, subscriptions, managed identities, and authorising Claude.
-- **Foundry** - Microsoft Foundry agents and toolboxes.
-- **Other** - MCP connectors and passkey sign-in with ASP.NET Core.
+- **Identity and Access Management (IAM)** - BankID, managed identities, passkeys, and authorising Claude with APIM.
+- **Artificial Intelligence** - Foundry agents, services, toolboxes, AG-UI, and Claude Code with MCP.
+- **Resilience** - durable execution with Temporal.
 
 ## AI assistance
 
@@ -33,7 +33,7 @@ Open `index.html` in a browser, or serve the folder with any static file server.
 To render a video, from `manim/` run for example:
 
 ```
-manim -pqh Use-Claude-MCP-Connectors-With-APIs.py
+manim -pqh Use-Claude-Code-With-Microsoft-IT-Admin-Graph-MCP.py
 ```
 
 ## License
